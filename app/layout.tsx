@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "To Help Those in Need",
+  title: "Save Pakistan",
   description: "Pakistan Needs Your Help - Donate Now",
 };
 
